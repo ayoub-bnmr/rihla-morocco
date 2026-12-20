@@ -6,7 +6,7 @@
   "publisher": "Ayoub Bnmr",
   "goatcounter": "https://rihlamorocco.goatcounter.com/count",
   "default_image": "assets/share.jpg",
-  "csp": "default-src 'self'; script-src 'self' 'unsafe-inline' https://gc.zgo.at https://bauval.org https://*.highperformanceformat.com https://*.adsterra.com https://*.bauval.org https://*.profitablecpmratenetwork.com https://*.topcreativeformat.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:; connect-src 'self' https:; frame-src https:; object-src 'none'; base-uri 'self'; form-action 'self'",
+  "csp": "default-src 'self'; script-src 'self' 'unsafe-inline' https://gc.zgo.at; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:; connect-src 'self' https:; frame-src https:; object-src 'none'; base-uri 'self'; form-action 'self'",
   "nav": [
     {
       "slug": "plan",
@@ -27,7 +27,7 @@
   ],
   "ads": {
     "top": "",
-    "bottom": "<script async fetchpriority=\"high\" data-cfasync=\"false\" src=\"https://bauval.org/21/80d821decd41501f552602c118c5541d\"></script><div id=\"container-80d821decd41501f552602c118c5541d\"></div>"
+    "bottom": ""
   },
   "notfound": "<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"><title>Page not found | Rihla Morocco</title><meta name=\"robots\" content=\"noindex\"><link rel=\"stylesheet\" href=\"/rihla-morocco/assets/style.css\"></head><body><main class=\"wrap\"><h1>Page not found</h1><p>That page does not exist. Start from the <a href=\"/rihla-morocco/\">home page</a> or the <a href=\"/rihla-morocco/itineraries/\">itineraries</a>.</p></main></body></html>"
 }
