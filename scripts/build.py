@@ -116,7 +116,10 @@ def parse(path):
         for line in fm.strip().split("\n"):
             if ":" in line:
                 k, v = line.split(":", 1)
-                meta[k.strip()] = v.strip()
+                v = v.strip()
+                if len(v) > 1 and v[0] == v[-1] and v[0] in "\"'":
+                    v = v[1:-1]
+                meta[k.strip()] = v
     meta.setdefault("slug", os.path.splitext(os.path.basename(path))[0])
     meta.setdefault("lang", CONFIG["default_lang"])
     meta.setdefault("layout", "page")
