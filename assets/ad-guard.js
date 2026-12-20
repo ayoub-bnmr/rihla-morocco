@@ -9,7 +9,13 @@
     "free movie","watch free","watch live","watch now","watch online","free stream","streaming",
     "torrent","casino","betting","poker","jackpot","lottery","free spin","spin to","slots",
     "porn","xxx","adult","nude","sexy","selfie","dating","singles","hot girls","hookup",
-    "her message","open her","click to see","meet women"];
+    "her message","open her","click to see","meet women","lonely","tonight","thriller","hd film",
+    "free hd","full movie"];
+  // A tile is only kept when it also looks like a normal product or service ad.
+  var ALLOW = ["hotel","travel","flight","tour","trip","book","course","learn","study","school",
+    "shop","store","deal","discount","offer","price","compare","save","insurance","bank","phone",
+    "laptop","software","app ","tools","business","market","delivery","furniture","home","kitchen",
+    "fashion","clothes","shoes","beauty","health","fitness","garden","car ","energy","solar"];
 
   function textBad(el) {
     var t = (el.innerText || "").toLowerCase();
@@ -17,6 +23,14 @@
     if (t.length > 2000) { t = t.slice(0, 2000); }
     for (var i = 0; i < BLOCK.length; i++) {
       if (t.indexOf(BLOCK[i]) > -1) { return true; }
+    }
+    return false;
+  }
+
+  function allowOk(el) {
+    var t = (el.innerText || "").toLowerCase();
+    for (var i = 0; i < ALLOW.length; i++) {
+      if (t.indexOf(ALLOW[i]) > -1) { return true; }
     }
     return false;
   }
@@ -35,7 +49,7 @@
     for (var i = 0; i < kids.length; i++) {
       if (smallestBad(kids[i], out)) { matchedChild = true; }
     }
-    if (!matchedChild && (textBad(el) || linkBad(el))) {
+    if (!matchedChild && (textBad(el) || linkBad(el) || !allowOk(el))) {
       out.push(el);
       return true;
     }
