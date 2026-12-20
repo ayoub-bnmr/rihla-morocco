@@ -11,12 +11,12 @@ priority: 0.9
 <p class="lead">Six pages, in the order most people need them. Read the first two before you book anything; the rest can wait until the week before you fly.</p>
 
 <div class="grid">
-<div class="card"><span class="tag">1</span><h3><a href="/rihla-morocco/plan/best-time-to-visit/">When to go</a></h3><p>Month by month, city by city: heat, rain, crowds and prices. Why April and October are not the same trip.</p></div>
-<div class="card"><span class="tag">2</span><h3><a href="/rihla-morocco/plan/budget/">What a day costs</a></h3><p>Three budget levels with real numbers, and the four things that quietly blow a Morocco budget.</p></div>
-<div class="card"><span class="tag">3</span><h3><a href="/rihla-morocco/plan/getting-around/">Getting around</a></h3><p>Train, coach, grand taxi, petit taxi, rental car. Times and fares, and which one to use where.</p></div>
-<div class="card"><span class="tag">4</span><h3><a href="/rihla-morocco/plan/sim-cards-and-internet/">SIM cards and internet</a></h3><p>Which operator, what a tourist SIM costs, and where coverage actually stops.</p></div>
-<div class="card"><span class="tag">5</span><h3><a href="/rihla-morocco/plan/safety-and-scams/">Safety and scams</a></h3><p>The seven situations that catch first-timers, and the calm way out of each.</p></div>
-<div class="card"><span class="tag">6</span><h3><a href="/rihla-morocco/plan/first-trip-questions/">First-trip questions</a></h3><p>Entry rules, dress, Ramadan, tipping, medication, water, and whether you need a guide.</p></div>
+<div class="card"><span class="tag">1</span><h3><a href="/plan/best-time-to-visit/">When to go</a></h3><p>Month by month, city by city: heat, rain, crowds and prices. Why April and October are not the same trip.</p></div>
+<div class="card"><span class="tag">2</span><h3><a href="/plan/budget/">What a day costs</a></h3><p>Three budget levels with real numbers, and the four things that quietly blow a Morocco budget.</p></div>
+<div class="card"><span class="tag">3</span><h3><a href="/plan/getting-around/">Getting around</a></h3><p>Train, coach, grand taxi, petit taxi, rental car. Times and fares, and which one to use where.</p></div>
+<div class="card"><span class="tag">4</span><h3><a href="/plan/sim-cards-and-internet/">SIM cards and internet</a></h3><p>Which operator, what a tourist SIM costs, and where coverage actually stops.</p></div>
+<div class="card"><span class="tag">5</span><h3><a href="/plan/safety-and-scams/">Safety and scams</a></h3><p>The seven situations that catch first-timers, and the calm way out of each.</p></div>
+<div class="card"><span class="tag">6</span><h3><a href="/plan/first-trip-questions/">First-trip questions</a></h3><p>Entry rules, dress, Ramadan, tipping, medication, water, and whether you need a guide.</p></div>
 </div>
 
 <h2>If you have not booked yet</h2>

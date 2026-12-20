@@ -13,7 +13,7 @@ priority: 0.8
 <p class="lead">Five days lets you do the three-day city plan without hurrying, add a day in the Atlas foothills, and still have a morning for the things you find on the way. No car needed.</p>
 
 <h2>Days 1 to 3 — the city</h2>
-<p>Follow the <a href="/rihla-morocco/itineraries/marrakech-3-days/">three-day Marrakech plan</a>: Jemaa el-Fna and the Koutoubia, then the palaces and the souks, then the Majorelle garden and a hammam. Spread it out: the medina rewards a slow second pass, and the monuments are cheaper in attention when you are not counting them.</p>
+<p>Follow the <a href="/itineraries/marrakech-3-days/">three-day Marrakech plan</a>: Jemaa el-Fna and the Koutoubia, then the palaces and the souks, then the Majorelle garden and a hammam. Spread it out: the medina rewards a slow second pass, and the monuments are cheaper in attention when you are not counting them.</p>
 
 <h2>Day 4 — the Ourika valley</h2>
 <p><strong>08:00.</strong> Grand taxi from Bab er Robb or the taxi rank near Jemaa el-Fna towards Ourika. A shared seat is about 40 MAD; a private grand taxi for the day, with waiting, is 500–700 MAD and is worth it for two or more people.</p>

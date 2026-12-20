@@ -18,7 +18,7 @@ priority: 0.4
 <li>No affiliate links inside itineraries. If that ever changes, the page will say so above the link.</li>
 <li>No paid placements, no "best hotels" lists that are really advertising.</li>
 <li>No content that promotes gambling, alcohol, or anything that would mislead a reader about money or health.</li>
-<li>No tracking that identifies you. See the <a href="/rihla-morocco/privacy/">privacy page</a>.</li>
+<li>No tracking that identifies you. See the <a href="/privacy/">privacy page</a>.</li>
 </ul>
 
 <h2>Corrections</h2>

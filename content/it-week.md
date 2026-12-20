@@ -22,7 +22,7 @@ priority: 0.9
 </tbody></table></div>
 
 <h2>Days 1–2 — Marrakech</h2>
-<p>Two days covers the medina, the palaces and the Majorelle garden. Follow the <a href="/rihla-morocco/itineraries/marrakech-3-days/">three-day plan</a> and drop the hammam day. Sleep in the medina; walk everywhere.</p>
+<p>Two days covers the medina, the palaces and the Majorelle garden. Follow the <a href="/itineraries/marrakech-3-days/">three-day plan</a> and drop the hammam day. Sleep in the medina; walk everywhere.</p>
 
 <h2>Day 3 — the train north</h2>
 <p><strong>Morning.</strong> Train from Marrakech to Casablanca, about 2h54, then a connection to Rabat, 50–60 minutes. Buy the through ticket at the station or on oncf-voyages.ma. Second class is 150–200 MAD for the whole run.</p>
@@ -32,7 +32,7 @@ priority: 0.9
 <h2>Days 4–5 — Fes</h2>
 <p><strong>Morning.</strong> Train to Fes, 2h40–3h10, 110–150 MAD.</p>
 <p><strong>Day 4 afternoon.</strong> Bab Boujloud, the medina's edge, and the view from the Marinid tombs at sunset.</p>
-<p><strong>Day 5.</strong> The medina with a licensed guide (400–500 MAD for a half day), Bou Inania, the tanneries and the souks. See the <a href="/rihla-morocco/itineraries/fes-2-days/">Fes two-day plan</a> for the timings.</p>
+<p><strong>Day 5.</strong> The medina with a licensed guide (400–500 MAD for a half day), Bou Inania, the tanneries and the souks. See the <a href="/itineraries/fes-2-days/">Fes two-day plan</a> for the timings.</p>
 
 <h2>Day 6 — Chefchaouen</h2>
 <p>Coach from Fes, about four hours, 90–120 MAD. Afternoon in the blue town: the kasbah, the spring, and the Spanish mosque for sunset. Stay in the medina, 200–400 MAD for a good double.</p>
@@ -52,4 +52,4 @@ priority: 0.9
 <p>That is about €450–510 for the week, excluding flights. Cut the rooms to 200 MAD and the food to 80 MAD a day and the same week costs about 2,900 MAD.</p>
 
 <h2>What to change</h2>
-<p>If you have one more day, add it to Fes rather than Marrakech: Fes rewards a second morning. If you want the desert, this is not the route — take the <a href="/rihla-morocco/itineraries/sahara-3-days/">three-day Sahara trip</a> from Marrakech instead and fly out of Fes, or add three days.</p>
+<p>If you have one more day, add it to Fes rather than Marrakech: Fes rewards a second morning. If you want the desert, this is not the route — take the <a href="/itineraries/sahara-3-days/">three-day Sahara trip</a> from Marrakech instead and fly out of Fes, or add three days.</p>
