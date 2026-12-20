@@ -5,7 +5,7 @@
   "default_lang": "en",
   "publisher": "Ayoub Bnmr",
   "goatcounter": "https://rihlamorocco.goatcounter.com/count",
-  "default_image": "assets/share.png",
+  "default_image": "assets/share.jpg",
   "csp": "default-src 'self'; script-src 'self' 'unsafe-inline' https://gc.zgo.at https://bauval.org https://*.highperformanceformat.com https://*.adsterra.com https://*.bauval.org https://*.profitablecpmratenetwork.com https://*.topcreativeformat.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:; connect-src 'self' https:; frame-src https:; object-src 'none'; base-uri 'self'; form-action 'self'",
   "nav": [
     {
