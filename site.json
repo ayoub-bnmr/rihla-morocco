@@ -1,7 +1,7 @@
 {
   "name": "Rihla Morocco",
   "tagline": "Independent Morocco travel planning: real itineraries, real prices in dirhams, checked monthly.",
-  "base_url": "https://rihlamorocco.netlify.app",
+  "base_url": "https://rihlamorocco.surge.sh",
   "default_lang": "en",
   "publisher": "Ayoub Bnmr",
   "goatcounter": "https://rihlamorocco.goatcounter.com/count",
