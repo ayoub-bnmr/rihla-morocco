@@ -4,10 +4,9 @@
    inventory. Fails open: any error leaves the tile alone. */
 (function () {
   "use strict";
-  var BLOCK = ["apk","download","install","installer","chrome","notification","notifications",
-    "update your browser","virus","your phone is","your device","warning","cleaner","vpn",
-    "free movie","watch free","stream","torrent","casino","betting","bet ","slot","poker",
-    "dating","singles near","porn","xxx","adult"];
+  var BLOCK = ["apk","download","install","notification","virus","your phone is","your device",
+    "clean your", "system warning","free movie","watch free","torrent","casino","betting",
+    "poker","porn","xxx","adult content"];
   function bad(node) {
     var t = (node.innerText || "").toLowerCase();
     if (t.length > 4000) { t = t.slice(0, 4000); }
