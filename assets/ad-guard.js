@@ -1,34 +1,62 @@
 /* Client-side ad guard for the Ayoub Bnmr sites.
-   Removes native-banner tiles whose text or links look like software/APK install
-   offers, fake browser or system notifications, streaming/piracy, betting or adult
-   inventory. Fails open: any error leaves the tile alone. */
+   Removes individual native-banner tiles whose text or links look like software/APK
+   install offers, fake system or browser notifications, live-streaming and piracy,
+   betting or adult inventory. It removes the smallest matching block, so one bad
+   tile never takes the whole banner with it. Fails open: any error leaves the ad alone. */
 (function () {
   "use strict";
   var BLOCK = ["apk","download","install","notification","virus","your phone is","your device",
     "free movie","watch free","watch live","live free","watch online","free stream","streaming",
     "torrent","casino","betting","poker","porn","xxx","adult content"];
-  function bad(node) {
-    var t = (node.innerText || "").toLowerCase();
-    if (t.length > 4000) { t = t.slice(0, 4000); }
+
+  function textBad(el) {
+    var t = (el.innerText || "").toLowerCase();
+    if (!t) { return false; }
+    if (t.length > 2000) { t = t.slice(0, 2000); }
     for (var i = 0; i < BLOCK.length; i++) {
       if (t.indexOf(BLOCK[i]) > -1) { return true; }
     }
-    var links = node.querySelectorAll("a[href]");
+    return false;
+  }
+
+  function linkBad(el) {
+    var links = el.querySelectorAll("a[href]");
     for (var j = 0; j < links.length; j++) {
       var h = (links[j].getAttribute("href") || "").toLowerCase();
-      if (/\.apk|\.exe|\.dmg|download|install/.test(h)) { return true; }
+      if (h.indexOf(".apk") > -1 || h.indexOf(".exe") > -1 || h.indexOf(".dmg") > -1) { return true; }
     }
     return false;
   }
+
+  function smallestBad(el, out) {
+    var kids = el.children, matchedChild = false;
+    for (var i = 0; i < kids.length; i++) {
+      if (smallestBad(kids[i], out)) { matchedChild = true; }
+    }
+    if (!matchedChild && (textBad(el) || linkBad(el))) {
+      out.push(el);
+      return true;
+    }
+    return matchedChild;
+  }
+
   function sweep() {
     var wraps = document.querySelectorAll(".ad-wrap");
     for (var i = 0; i < wraps.length; i++) {
       var kids = wraps[i].children;
-      for (var k = kids.length - 1; k >= 0; k--) {
-        if (bad(kids[k])) { kids[k].parentNode.removeChild(kids[k]); }
+      for (var k = 0; k < kids.length; k++) {
+        var kid = kids[k];
+        if (kid.tagName === "SCRIPT") { continue; }
+        var found = [];
+        if (smallestBad(kid, found)) {
+          for (var f = 0; f < found.length; f++) {
+            if (found[f].parentNode) { found[f].parentNode.removeChild(found[f]); }
+          }
+        }
       }
     }
   }
+
   function start() {
     try {
       sweep();
@@ -39,6 +67,7 @@
       }
     } catch (e) {}
   }
+
   if (document.readyState === "loading") {
     document.addEventListener("DOMContentLoaded", start);
   } else { start(); }
