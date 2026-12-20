@@ -5,8 +5,8 @@
 (function () {
   "use strict";
   var BLOCK = ["apk","download","install","notification","virus","your phone is","your device",
-    "clean your", "system warning","free movie","watch free","torrent","casino","betting",
-    "poker","porn","xxx","adult content"];
+    "free movie","watch free","watch live","live free","watch online","free stream","streaming",
+    "torrent","casino","betting","poker","porn","xxx","adult content"];
   function bad(node) {
     var t = (node.innerText || "").toLowerCase();
     if (t.length > 4000) { t = t.slice(0, 4000); }
