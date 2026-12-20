@@ -6,8 +6,10 @@
 (function () {
   "use strict";
   var BLOCK = ["apk","download","install","notification","virus","your phone is","your device",
-    "free movie","watch free","watch live","live free","watch online","free stream","streaming",
-    "torrent","casino","betting","poker","porn","xxx","adult content"];
+    "free movie","watch free","watch live","watch now","watch online","free stream","streaming",
+    "torrent","casino","betting","poker","jackpot","lottery","free spin","spin to","slots",
+    "porn","xxx","adult","nude","sexy","selfie","dating","singles","hot girls","hookup",
+    "her message","open her","click to see","meet women"];
 
   function textBad(el) {
     var t = (el.innerText || "").toLowerCase();
