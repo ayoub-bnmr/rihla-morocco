@@ -8,11 +8,26 @@
   "default_image": "assets/share.png",
   "csp": "default-src 'self'; script-src 'self' 'unsafe-inline' https://gc.zgo.at https://*.highperformanceformat.com https://*.adsterra.com https://*.bauval.org https://*.profitablecpmratenetwork.com https://*.topcreativeformat.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self' data:; connect-src 'self' https:; frame-src https:; object-src 'none'; base-uri 'self'; form-action 'self'",
   "nav": [
-    {"slug": "plan", "label": "Plan your trip"},
-    {"slug": "itineraries", "label": "Itineraries"},
-    {"slug": "cities", "label": "Cities"},
-    {"slug": "costs", "label": "What it costs"}
+    {
+      "slug": "plan",
+      "label": "Plan your trip"
+    },
+    {
+      "slug": "itineraries",
+      "label": "Itineraries"
+    },
+    {
+      "slug": "cities",
+      "label": "Cities"
+    },
+    {
+      "slug": "costs",
+      "label": "What it costs"
+    }
   ],
-  "ads": {"top": "", "bottom": ""},
+  "ads": {
+    "top": "<script>atOptions={'key':'ddde3016dc3adc570a036c7e71e20496','format':'iframe','height':250,'width':300,'params':{}};</script><script data-cfasync=\"false\" src=\"https://bauval.org/22/ddde3016dc3adc570a036c7e71e20496\"></script>",
+    "bottom": "<script async fetchpriority=\"high\" data-cfasync=\"false\" src=\"https://bauval.org/21/60859f9eec4a3b94f187f1e2bfb1e061\"></script><div id=\"container-60859f9eec4a3b94f187f1e2bfb1e061\"></div>"
+  },
   "notfound": "<!doctype html><html lang=\"en\"><head><meta charset=\"utf-8\"><title>Page not found | Rihla Morocco</title><meta name=\"robots\" content=\"noindex\"><link rel=\"stylesheet\" href=\"/rihla-morocco/assets/style.css\"></head><body><main class=\"wrap\"><h1>Page not found</h1><p>That page does not exist. Start from the <a href=\"/rihla-morocco/\">home page</a> or the <a href=\"/rihla-morocco/itineraries/\">itineraries</a>.</p></main></body></html>"
 }
