@@ -4,7 +4,7 @@ description: What data this site collects, which third parties see your visit, a
 slug: privacy
 layout: page
 date: 2026-12-20
-updated: 2026-12-20
+updated: 2026-12-21
 noindex: no
 priority: 0.3
 ---
@@ -14,7 +14,7 @@ priority: 0.3
 <p>We count visits with GoatCounter, a privacy-friendly analytics service that does not use cookies and does not build a profile of you. It records the page you opened, the referring site, your country and your browser type in aggregate. It does not record your IP address in a form that identifies you, and there is nothing to opt out of.</p>
 
 <h2>Advertising</h2>
-<p>Pages carry advertising from third-party ad networks, which is how the site pays for itself. Those networks may set cookies or use similar technologies to measure and target ads. We ask the networks to block adult, gambling, dating and download-offer advertising on this site, and we do not run pop-ups, redirects or ads that cover the content.</p>
+<p>The site carries no advertising at present. If a network is added, this page will name it and say what it collects before the first ad appears, and no ad will cover the page you are reading.</p>
 <p>If you want to avoid ad tracking, a browser with third-party cookies blocked, or an extension that blocks ads, will stop most of it. The pages work without advertising scripts.</p>
 
 <h2>Hosting</h2>
