@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://rihlamorocco.surge.sh/sitemap.xml
+Sitemap: https://ayoub-bnmr.github.io/rihla-morocco/sitemap.xml
