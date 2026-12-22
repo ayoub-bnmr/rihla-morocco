@@ -288,15 +288,25 @@ def faq_entities(body):
 # so nothing jumps when a creative loads. Wirdi deliberately has no slots at all:
 # its privacy page promises the site carries no advertising, permanently.
 def inject_ad_slots(html):
-    top = '<div class="ad-slot ad-slot-top" data-slot="top" aria-hidden="true"></div>'
-    mid = '<div class="ad-slot ad-slot-mid" data-slot="mid" aria-hidden="true"></div>'
-    bot = '<div class="ad-slot ad-slot-bottom" data-slot="bottom" aria-hidden="true"></div>'
-    html = html.replace('<main id="main" class="wrap">', '<main id="main" class="wrap">' + top, 1)
+    """Show the three ad slots, each wrapped so the guard can police the network's tiles."""
+    if 'class="ad-slot' in html:
+        return html
+    ads = CONFIG.get("ads") or {}
+    if any((ads.get(k) or "").strip() for k in ("top", "mid", "bottom")):
+        html = html.replace("<body>", '<body class="ads-on">', 1)
+
+    def box(cls, name):
+        return ('<div class="ad-slot %s" data-slot="%s">%s</div>'
+                % (cls, name, ad_slot(name)))
+
+    html = html.replace('<main id="main" class="wrap">',
+                        '<main id="main" class="wrap">' + box("ad-slot-top", "top"), 1)
     ends = [m.end() for m in re.finditer(r"</h2>", html)]
     if len(ends) >= 2:
         i = ends[1]
-        html = html[:i] + mid + html[i:]
-    html = html.replace('<footer class="site">', bot + '<footer class="site">', 1)
+        html = html[:i] + box("ad-slot-mid", "mid") + html[i:]
+    html = html.replace('<footer class="site">',
+                        box("ad-slot-bottom", "bottom") + '<footer class="site">', 1)
     return html
 
 
