@@ -238,7 +238,7 @@ def render(meta, body, pages):
 <link rel="stylesheet" href="{base}/assets/style.css">
 <link rel="alternate" type="application/rss+xml" title="{esc(c['name'])}" href="{base}/feed.xml">
 <script data-goatcounter="{c['goatcounter']}" async src="//gc.zgo.at/count.js"></script>
-<script src="{base}/assets/ad-guard.js" defer></script>
+<script src="{base}/assets/ad-guard.js?v=15e56b06" defer></script>
 {''.join(f'<script type="application/ld+json">{json.dumps(x, ensure_ascii=False)}</script>' for x in ld)}
 </head>
 <body>
