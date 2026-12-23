@@ -30,6 +30,17 @@
     var t = (el.innerText || "").toLowerCase();
     return t.length > 2000 ? t.slice(0, 2000) : t;
   }
+  // Streaming offers phrase the same thing in endless ways ("Watch Football For Free",
+  // "Live in HD", "Free stream tonight"). Catch the shape: a watching word plus free.
+  var WATCH = ["watch", "stream", "live ", "football", "match", "nba", "nfl", "ufc", "tv "];
+  function piracyShape(t) {
+    if (t.indexOf("free") < 0) { return false; }
+    for (var i = 0; i < WATCH.length; i++) {
+      if (t.indexOf(WATCH[i]) > -1) { return true; }
+    }
+    return false;
+  }
+
   function has(list, t) {
     for (var i = 0; i < list.length; i++) {
       if (t.indexOf(list[i]) > -1) { return true; }
@@ -65,7 +76,7 @@
     }
     if (!matchedChild) {
       var t = text(el);
-      if (t && (has(BLOCK, t) || linkBad(el))) { out.push(el); return true; }
+      if (t && (has(BLOCK, t) || piracyShape(t) || linkBad(el))) { out.push(el); return true; }
     }
     return matchedChild;
   }
