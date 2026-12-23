@@ -30,16 +30,11 @@
     var t = (el.innerText || "").toLowerCase();
     return t.length > 2000 ? t.slice(0, 2000) : t;
   }
-  // Streaming offers phrase the same thing in endless ways ("Watch Football For Free",
-  // "Live in HD", "Free stream tonight"). Catch the shape: a watching word plus free.
-  var WATCH = ["watch", "stream", "live", "football", "matches", "match ", "soccer",
-    "wnba", "nba", "nfl", "ufc", "boxing", "fight night", "tv "];
-  function piracyShape(t) {
-    for (var i = 0; i < WATCH.length; i++) {
-      if (t.indexOf(WATCH[i]) > -1) { return true; }
-    }
-    return false;
-  }
+  // Piracy says the same few things. Match the phrasing, not the word "watch":
+  // a VPN tile that says "watch safely" is not piracy and must stay.
+  var PIRACY = ["free stream", "stream free", "watch free", "free watch", "live free",
+    "free live", "match free", "free match", "watch for free", "free football",
+    "free soccer", "free nba", "free nfl", "free ufc", "free tv", "free iptv", "iptv"];
 
   function has(list, t) {
     for (var i = 0; i < list.length; i++) {
@@ -76,7 +71,7 @@
     }
     if (!matchedChild) {
       var t = text(el);
-      if (t && (has(BLOCK, t) || piracyShape(t) || linkBad(el))) { out.push(el); return true; }
+      if (t && (has(BLOCK, t) || has(PIRACY, t) || linkBad(el))) { out.push(el); return true; }
     }
     return matchedChild;
   }
