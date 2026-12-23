@@ -19,7 +19,8 @@
     "cigarette", "vape", "tobacco",
     // piracy
     "torrent", "free movie", "full movie", "watch free", "free stream", "free hd movie",
-    "download movie", "hd film"
+    "download movie", "hd film", "streaming", "live stream", "watch live", "watch now",
+    "live in hd", "free football", "free nba", "free nfl", "free ufc"
   ];
   // Allowed but counted: app-install and system-alert style banners.
   var APPINSTALL = ["apk", "install", "download", "your phone is", "your device",
