@@ -32,9 +32,9 @@
   }
   // Streaming offers phrase the same thing in endless ways ("Watch Football For Free",
   // "Live in HD", "Free stream tonight"). Catch the shape: a watching word plus free.
-  var WATCH = ["watch", "stream", "live ", "football", "match", "nba", "nfl", "ufc", "tv "];
+  var WATCH = ["watch", "stream", "live", "football", "matches", "match ", "soccer",
+    "wnba", "nba", "nfl", "ufc", "boxing", "fight night", "tv "];
   function piracyShape(t) {
-    if (t.indexOf("free") < 0) { return false; }
     for (var i = 0; i < WATCH.length; i++) {
       if (t.indexOf(WATCH[i]) > -1) { return true; }
     }
