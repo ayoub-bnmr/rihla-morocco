@@ -136,6 +136,40 @@ def rebase(h, base):
     return re.sub(r'(href|src)="/(?!/)', lambda m: '%s="%s/' % (m.group(1), base), h)
 
 
+
+def daily_pick(pages, meta, base):
+    """One item chosen by today's date from pages we already publish.
+
+    Nothing is invented: the block is a date rotation over our own articles.
+    """
+    lang = meta.get("lang") or CONFIG.get("default_lang", "en")
+    label = CONFIG.get("daily_label_" + lang) or CONFIG.get("daily_label") or ""
+    if not label:
+        return ""
+    skip = {"", "index", "about", "privacy", "contact", "confidentialite",
+            "a-propos", "en", "fr", "ar", "404", "weekly-menu", "menu",
+            "concours", "ar/concours", "ar/menu", "piece-du-mois"}
+    cands = []
+    for p in pages:
+        s = p.get("slug") or ""
+        if s in skip or s.endswith("/index") or s.endswith("-index"):
+            continue
+        if (p.get("lang") or CONFIG.get("default_lang", "en")) != lang:
+            continue
+        if p.get("layout") != "article" or not p.get("title"):
+            continue
+        cands.append(p)
+    if not cands:
+        return ""
+    cands.sort(key=lambda p: p["slug"])
+    day = int(datetime.now(timezone.utc).timestamp() // 86400)
+    pick = cands[day % len(cands)]
+    today = datetime.now(timezone.utc).date().isoformat()
+    return ('<aside class="daily-pick"><h2>%s</h2>'
+            '<p><a href="%s">%s</a></p>'
+            '<p class="small">%s</p></aside>') % (
+        esc(label), url_for(pick), esc(pick["title"]), today)
+
 def url_for(meta):
     base = CONFIG["base_url"].rstrip("/")
     if meta["slug"] == "index":
@@ -214,6 +248,7 @@ def render(meta, body, pages):
 
     printbtn = '<button class="printbtn" onclick="window.print()">Print this page</button>' if meta.get("print") == "yes" else ""
 
+    daily = daily_pick(pages, meta, base) if meta["slug"] in ("index", "ar", "fr", "en") else ""
     return f"""<!doctype html>
 <html lang="{lang}" dir="{c.get('dir', 'ltr')}">
 <head>
@@ -256,6 +291,7 @@ def render(meta, body, pages):
 <p class="meta">{f'<time datetime="{date}">' + c.get('label_updated','Updated') + f' {date}</time>' if date else ''}{(c.get('label_checked_sep',' · Prices and details checked ') + checked) if checked else ''}</p>
 {ad_slot('top')}
 {rebase(md(body), base)}
+{daily}
 {ad_slot('bottom')}
 </article>
 {related}
