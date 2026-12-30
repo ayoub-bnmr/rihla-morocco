@@ -291,7 +291,6 @@ def render(meta, body, pages):
 <p class="meta">{f'<time datetime="{date}">' + c.get('label_updated','Updated') + f' {date}</time>' if date else ''}{(c.get('label_checked_sep',' · Prices and details checked ') + checked) if checked else ''}</p>
 {daily}
 {rebase(md(body), base)}
-{ad_slot('bottom')}
 </article>
 {related}
 </main>
