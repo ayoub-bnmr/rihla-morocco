@@ -289,7 +289,6 @@ def render(meta, body, pages):
 {printbtn}
 <h1>{esc(title)}</h1>
 <p class="meta">{f'<time datetime="{date}">' + c.get('label_updated','Updated') + f' {date}</time>' if date else ''}{(c.get('label_checked_sep',' · Prices and details checked ') + checked) if checked else ''}</p>
-{ad_slot('top')}
 {daily}
 {rebase(md(body), base)}
 {ad_slot('bottom')}
